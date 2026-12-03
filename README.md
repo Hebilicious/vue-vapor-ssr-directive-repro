@@ -35,3 +35,9 @@ if (typeof dir !== 'function' && dir.getSSRProps) {
 ```
 
 A Vapor custom directive is always a function (`VaporDirective`). So Vue never calls its `getSSRProps`.
+
+## Fix
+
+Issue: https://github.com/Hebilicious/core/issues/3
+
+Pull request: https://github.com/Hebilicious/core/pull/4 (into the `minor` branch, where the Vapor code is)
